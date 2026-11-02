@@ -1,0 +1,130 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-09-20'
+method: searched
+source: https://aws.amazon.com/global-accelerator/pricing/
+sources:
+- https://aws.amazon.com/global-accelerator/pricing/
+provenance:
+  tool: planning/api-economics/harvest_pricing.py
+  run: 20260920T120546
+  grounding: every price_text was found verbatim in the fetched page text
+audience: developer-api
+pricing_basis: usage-other
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-09-20'
+published: true
+note: Pricing is hourly fixed fee per accelerator plus a per-GB DT-Premium rate varying by source region
+  and destination edge location; full matrix on page, representative rows captured. Public IPv4 address
+  charges apply separately.
+plan_count: 7
+currency: USD
+plans:
+- name: Accelerator fixed fee
+  price_text: $0.025
+  price: 0.025
+  currency: USD
+  period: per-use
+  unit: per full or partial hour per accelerator
+- name: 'DT-Premium: United States & Canada to United States, Mexico, Canada'
+  price_text: $0.015 /GB
+  price: 0.015
+  currency: USD
+  period: per-use
+  unit: GB
+- name: 'DT-Premium: United States & Canada to Asia Pacific'
+  price_text: $0.035 /GB
+  price: 0.035
+  currency: USD
+  period: per-use
+  unit: GB
+- name: 'DT-Premium: United States & Canada to Australia & New Zealand'
+  price_text: $0.105 /GB
+  price: 0.105
+  currency: USD
+  period: per-use
+  unit: GB
+- name: 'DT-Premium: Asia Pacific to Asia Pacific'
+  price_text: $0.010 /GB
+  price: 0.01
+  currency: USD
+  period: per-use
+  unit: GB
+- name: 'DT-Premium: India to United States'
+  price_text: $0.025 /GB
+  price: 0.025
+  currency: USD
+  period: per-use
+  unit: GB
+- name: 'DT-Premium: South Africa to South Africa, Kenya & Nigeria'
+  price_text: $0.010 /GB
+  price: 0.01
+  currency: USD
+  period: per-use
+  unit: GB
+x-canonical:
+  generated: '2026-11-01'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - hybrid
+  units:
+  - compute
+  - data
+  plans:
+  - name: Accelerator fixed fee
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - compute
+    periods:
+    - other
+  - name: 'DT-Premium: United States & Canada to United States, Mexico, Canada'
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - data
+    periods:
+    - other
+  - name: 'DT-Premium: United States & Canada to Asia Pacific'
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - data
+    periods:
+    - other
+  - name: 'DT-Premium: United States & Canada to Australia & New Zealand'
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - data
+    periods:
+    - other
+  - name: 'DT-Premium: Asia Pacific to Asia Pacific'
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - data
+    periods:
+    - other
+  - name: 'DT-Premium: India to United States'
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - data
+    periods:
+    - other
+  - name: 'DT-Premium: South Africa to South Africa, Kenya & Nigeria'
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - data
+    periods:
+    - other
