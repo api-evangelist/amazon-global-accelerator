@@ -5,12 +5,21 @@ artifacts:
   agentic-access/amazon-global-accelerator-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-global-accelerator-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/amazon-global-accelerator-authentication.yml:
     method: derived
     evidence: declared in the artifact
   capabilities/amazon-global-accelerator-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  cli/amazon-global-accelerator-cli.yml:
+    method: searched
+    evidence: declared in the artifact
   ? collections/amazon-global-accelerator-x-amz-target-globalaccelerator-v20180706-addcustomroutingendpoints-api.opencollection.json
   : method: unknown
     evidence: no authorship recorded
@@ -311,6 +320,21 @@ artifacts:
   collections/amazon-global-accelerator.postman_collection.json:
     method: derived
     evidence: openapi/amazon-global-accelerator
+  conformance/amazon-global-accelerator-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-global-accelerator-conventions.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-license/amazon-global-accelerator-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
+  data-model/amazon-global-accelerator-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  errors/amazon-global-accelerator-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/amazon-global-accelerator-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -893,6 +917,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-global-accelerator-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -902,7 +929,43 @@ artifacts:
   json-ld/amazon-global-accelerator-context.jsonld:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-global-accelerator-advertise-byoip-cidr-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-global-accelerator-allow-custom-routing-traffic-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-global-accelerator-create-cross-account-attachment-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-global-accelerator-delete-cross-account-attachment-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-global-accelerator-deny-custom-routing-traffic-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-global-accelerator-describe-cross-account-attachment-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-global-accelerator-list-cross-account-attachments-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-global-accelerator-list-cross-account-attachments-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-global-accelerator-list-cross-account-resources-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-global-accelerator-list-cross-account-resources-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-global-accelerator-provision-byoip-cidr-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-global-accelerator-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-global-accelerator-update-cross-account-attachment-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/global-accelerator-accelerator-attributes-schema.json:
@@ -2057,7 +2120,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -2126,10 +2189,21 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-global-accelerator-openapi.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/amazon-global-accelerator-lifecycle.yml:
+    method: searched
+    evidence: declared in the artifact
+  llms/amazon-global-accelerator-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-global-accelerator-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-global-accelerator-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-global-accelerator-aws-global-accelerator-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -2139,6 +2213,12 @@ artifacts:
   openapi/amazon-global-accelerator-operations-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  packages/amazon-global-accelerator-packages.yml:
+    method: unknown
+    evidence: no authorship recorded
+  patterns/amazon-global-accelerator-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-global-accelerator-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -2289,10 +2369,16 @@ artifacts:
   postman/amazon-global-accelerator-x-amz-target-globalaccelerator-v20180706-withdrawbyoipcidr-api.postman_collection.json:
     method: unknown
     evidence: no authorship recorded
+  privacy/amazon-global-accelerator-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/amazon-global-accelerator-rate-limits.yml:
-    method: generated
+    method: searched
     evidence: declared in the artifact
   rules/amazon-global-accelerator-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-global-accelerator-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-global-accelerator-spectral-rules.yml:
@@ -2301,6 +2387,9 @@ artifacts:
   security/amazon-global-accelerator-domain-security.yml:
     method: unknown
     evidence: no authorship recorded
+  security/amazon-global-accelerator-trust-center.yml:
+    method: searched
+    evidence: declared in the artifact
   security/amazon-global-accelerator-vulnerability-disclosure.yml:
     method: searched
     evidence: declared in the artifact
@@ -2308,8 +2397,27 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   smithy/global-accelerator-2018-08-08.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/global-accelerator/service/2018-08-08/global-accelerator-2018-08-08.json
+      (sha256 7fd35ca61ebc, fetched 2026-11-11T21:10:04+00:00)
+  terms/amazon-global-accelerator-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-global-accelerator-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-global-accelerator-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-global-accelerator-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-global-accelerator-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-global-accelerator-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-global-accelerator-well-known.yml:
     method: unknown
     evidence: no authorship recorded
